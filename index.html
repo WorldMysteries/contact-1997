@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Контакт (1997) — американская научно-фантастическая драма</title>
+<style>
+  :root {
+    --bg: #070b18;
+    --bg-card: #0d1428;
+    --bg-card-2: #111a33;
+    --accent: #6fb7ff;
+    --accent-2: #9db8ff;
+    --text: #e8eefb;
+    --muted: #9aa8c7;
+    --line: #22304f;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    background:
+      radial-gradient(1200px 600px at 80% -10%, rgba(60, 90, 180, .25), transparent 60%),
+      radial-gradient(900px 500px at 10% 110%, rgba(120, 80, 200, .18), transparent 60%),
+      var(--bg);
+    color: var(--text);
+    font-family: Georgia, "Times New Roman", "Noto Serif SC", serif;
+    line-height: 1.65;
+    font-size: clamp(1rem, 0.95rem + 0.3vw, 1.125rem);
+  }
+  .wrap { max-width: 1100px; margin: 0 auto; padding: 0 clamp(1rem, 4vw, 2.5rem); }
+
+  header.hero { padding: clamp(2.5rem, 7vw, 5rem) 0 clamp(1.5rem, 4vw, 3rem); }
+  .hero-grid { display: flex; gap: clamp(1.25rem, 4vw, 3rem); align-items: flex-start; flex-wrap: wrap; }
+  .hero-text { flex: 1 1 340px; min-width: 0; }
+  .kicker {
+    display: inline-block; font-family: Verdana, sans-serif; font-size: clamp(.7rem, 2.4vw, .82rem);
+    letter-spacing: .22em; text-transform: uppercase; color: var(--accent);
+    border: 1px solid var(--line); border-radius: 999px; padding: .4em 1em; margin-bottom: 1.2em;
+    background: rgba(111, 183, 255, .06);
+  }
+  h1 {
+    font-family: Verdana, "Noto Sans SC", sans-serif;
+    font-size: clamp(2.2rem, 8vw, 4.2rem);
+    line-height: 1.08; letter-spacing: .04em; margin-bottom: .35em;
+  }
+  .subtitle { color: var(--accent-2); font-style: italic; font-size: clamp(1.05rem, 3.6vw, 1.4rem); margin-bottom: 1.2em; }
+  .lead { color: var(--muted); max-width: 62ch; }
+  .poster { flex: 0 1 260px; margin: 0 auto; }
+  .poster img {
+    width: 100%; max-width: 260px; height: auto; display: block;
+    border: 1px solid var(--line); border-radius: 12px;
+    box-shadow: 0 18px 50px rgba(0, 0, 0, .55);
+  }
+  .poster figcaption { font-family: Verdana, sans-serif; font-size: .72rem; color: var(--muted); text-align: center; padding-top: .6em; }
+
+  section { padding: clamp(1.5rem, 4vw, 2.75rem) 0; }
+  h2 {
+    font-family: Verdana, "Noto Sans SC", sans-serif;
+    font-size: clamp(1.35rem, 4.5vw, 1.9rem); margin-bottom: 1em;
+    color: var(--text);
+  }
+  h2 span.num { color: var(--accent); margin-right: .5em; font-size: .9em; }
+  p + p { margin-top: .9em; }
+  .muted { color: var(--muted); }
+
+  .facts-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 1rem; }
+  .fact {
+    background: var(--bg-card); border: 1px solid var(--line); border-radius: 12px;
+    padding: 1.1rem 1.2rem;
+  }
+  .fact dt {
+    font-family: Verdana, sans-serif; font-size: .72rem; letter-spacing: .14em;
+    text-transform: uppercase; color: var(--accent); margin-bottom: .35em;
+  }
+  .fact dd { font-size: .98rem; }
+
+  .table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; background: var(--bg-card); }
+  table { width: 100%; border-collapse: collapse; min-width: 480px; }
+  th, td { padding: .8em 1em; text-align: left; border-bottom: 1px solid var(--line); }
+  th {
+    font-family: Verdana, sans-serif; font-size: .74rem; letter-spacing: .12em;
+    text-transform: uppercase; color: var(--accent); background: var(--bg-card-2);
+  }
+  tr:last-child td { border-bottom: none; }
+  td.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+  .cast-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem; }
+  .cast {
+    background: var(--bg-card); border: 1px solid var(--line); border-left: 3px solid var(--accent);
+    border-radius: 10px; padding: .9rem 1.1rem;
+  }
+  .cast b { display: block; font-family: Verdana, sans-serif; font-size: .92rem; }
+  .cast span { color: var(--muted); font-size: .88rem; }
+
+  ul.points { list-style: none; }
+  ul.points li {
+    padding: .7em 0 .7em 1.8em; position: relative;
+    border-bottom: 1px dashed var(--line);
+  }
+  ul.points li:last-child { border-bottom: none; }
+  ul.points li::before {
+    content: "◆"; position: absolute; left: .1em; top: .72em;
+    color: var(--accent); font-size: .8em;
+  }
+
+  blockquote {
+    border-left: 3px solid var(--accent); background: rgba(111, 183, 255, .05);
+    padding: 1.1rem 1.4rem; border-radius: 0 12px 12px 0;
+    font-style: italic; font-size: clamp(1.05rem, 3.5vw, 1.3rem);
+    margin: 1.5rem 0;
+  }
+  blockquote footer { font-style: normal; font-family: Verdana, sans-serif; font-size: .8rem; color: var(--muted); margin-top: .7em; }
+  blockquote footer em { color: var(--accent-2); }
+
+  .still img {
+    width: 100%; max-width: 760px; height: auto; display: block; margin: 1.2rem auto 0;
+    border: 1px solid var(--line); border-radius: 12px;
+  }
+  .still figcaption { font-family: Verdana, sans-serif; font-size: .74rem; color: var(--muted); text-align: center; padding-top: .5em; }
+
+  footer.src { border-top: 1px solid var(--line); margin-top: 2rem; padding: 1.5rem 0 2.5rem; }
+  footer.src p, footer.src a { font-family: Verdana, sans-serif; font-size: .78rem; color: var(--muted); }
+  footer.src a { color: var(--accent); text-decoration: none; }
+  footer.src a:hover { text-decoration: underline; }
+
+  @media (max-width: 640px) {
+    .hero-grid { flex-direction: column-reverse; }
+    .poster { flex-basis: auto; }
+    .poster img { max-width: 200px; }
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <span class="kicker">Научная фантастика · Драма · 1997</span>
+      <h1>КОНТАКТ</h1>
+      <p class="subtitle">Contact — «Если во Вселенной только мы, это чудовищная расточительность пространства»</p>
+      <p class="lead">
+        Американский научно-фантастический драматический фильм режиссёра Роберта Земекиса,
+        вышедший в 1997 году. Экранизация одноимённого романа астронома и писателя Карла Сагана
+        (1985), рассказывающая о докторе Элли Эрроуэй, учёной из проекта SETI, которая впервые
+        получает достоверный сигнал от внеземной цивилизации. В главных ролях — Джоди Фостер и
+        Мэттью Макконахи.
+      </p>
+    </div>
+    <figure class="poster">
+      <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/93638c8aada1.webp" alt="Постер фильма «Контакт» (1997)">
+      <figcaption>Кинотеатральный постер фильма</figcaption>
+    </figure>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section id="info">
+    <h2><span class="num">01</span>Карточка фильма</h2>
+    <div class="facts-grid">
+      <dl class="fact"><dt>Год выпуска</dt><dd>1997 (премьера в США — 11 июля 1997)</dd></dl>
+      <dl class="fact"><dt>Режиссёр</dt><dd>Роберт Земекис</dd></dl>
+      <dl class="fact"><dt>По роману</dt><dd>Карл Саган, «Контакт» (1985); сценарий — Джеймс В. Харт, Майкл Голденберг</dd></dl>
+      <dl class="fact"><dt>Композитор</dt><dd>Алан Сильвестри</dd></dl>
+      <dl class="fact"><dt>Оператор</dt><dd>Дон Бёрджесс</dd></dl>
+      <dl class="fact"><dt>Жанр</dt><dd>Научная фантастика, драма</dd></dl>
+      <dl class="fact"><dt>Хронометраж</dt><dd>около 150 минут (149–150 мин)</dd></dl>
+      <dl class="fact"><dt>Бюджет</dt><dd>$90 000 000 (оценка IMDb)</dd></dl>
+      <dl class="fact"><dt>Сборы в мире</dt><dd>$171 120 329, в США — $100 920 329</dd></dl>
+      <dl class="fact"><dt>Компании</dt><dd>Warner Bros., South Amboy Ventures</dd></dl>
+    </div>
+  </section>
+
+  <section id="plot">
+    <h2><span class="num">02</span>Сюжет</h2>
+    <p>
+      Доктор Элинор «Элли» Эрроуэй (Джоди Фостер) с детства одержима вопросом: есть ли кто-нибудь
+      ещё во Вселенной? Став учёным, она возглавляет программу прослушивания космоса в рамках
+      проекта SETI — поиска внеземного разума. Работа в обсерватории Арекибо в Пуэрто-Рико,
+      а затем и в Национальной радиоастрономической обсерватории в Нью-Мексико, ставит её в
+      противостояние и с чиновниками, готовыми урезать финансирование «бесполезной» науки,
+      и с религиозным мыслителем Палмером Джоссом (Мэттью Макконахи), для которого наука без веры — пустота.
+    </p>
+    <p>
+      Однажды среди шума из глубокого космоса приёмники ловят мощный сигнал: источник — звезда
+      Вега в созвездии Лира, удалённая от Земли на 26 световых лет. Внутри сигнала скрыта
+      чертёжная документация некого грандиозного устройства — Машины. Вокруг строительства
+      разворачивается всемирная политическая борьба: кто полетит, кто контролирует проект
+      и что значит само путешествие. Машину возводят на космодроме на острове Хоккайдо в Японии,
+      и в конце концов Элли занимает место в сфере, спроектированной инопланетным разумом.
+    </p>
+    <p>
+      Путешествие длится восемнадцать часов — по её ощущениям, — но на Земле оборудование
+      фиксирует лишь секундный сбой, и возвращённый гондолой отсек падает в океан. Комиссия
+      объявляет произошедшее отказом техники; Элли остаётся с воспоминаниями и без доказательств.
+      Финал фильма — тихое подтверждение: в записанных за время полёта восемнадцати часах
+      «помех» скрывается невидимое глазу послание, отвечающее на главный вопрос героини.
+      Ответ на вопрос «во что верить, когда нет доказательств» остаётся сердцем фильма —
+      наука и вера оказываются не врагами, а двумя языками одного удивления.
+    </p>
+    <figure class="still">
+      <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/5a5423a24552.jpg" alt="Кадр из фильма «Контакт»: Элли Эрроуэй в наушниках у антенн радиообсерватории">
+      <figcaption>Элли Эрроуэй в наушниках среди антенн радиообсерватории — кадр из фильма</figcaption>
+    </figure>
+  </section>
+
+  <section id="cast">
+    <h2><span class="num">03</span>Основные актёры</h2>
+    <div class="cast-grid">
+      <div class="cast"><b>Джоди Фостер</b><span>доктор Элинор «Элли» Эрроуэй, радиоастроном SETI</span></div>
+      <div class="cast"><b>Мэттью Макконахи</b><span>Палмер Джосс, философ и богослов</span></div>
+      <div class="cast"><b>Джеймс Вудс</b><span>Майкл Китц, советник по национальной безопасности</span></div>
+      <div class="cast"><b>Том Скерритт</b><span>доктор Дэвид Драмлин, шеф NASA</span></div>
+      <div class="cast"><b>Анжела Бассетт</b><span>Рэйчел Константайн, директор пресс-службы Белого дома</span></div>
+      <div class="cast"><b>Джон Хёрт</b><span>С. Р. Хэдден, эксцентричный миллиардер</span></div>
+      <div class="cast"><b>Уильям Фихтнер</b><span>Кент Кларк, слепой коллега Элли</span></div>
+      <div class="cast"><b>Джен Мэлоун</b><span>юная Элли Эрроуэй</span></div>
+    </div>
+  </section>
+
+  <section id="trivia">
+    <h2><span class="num">04</span>Интересные факты</h2>
+    <ul class="points">
+      <li>Роман Карла Сагана «Контакт» вышел в 1985 году и вырос из научно-популярного проекта Сагана и его жены Энн Друян о том, каким мог бы быть первый контакт с инопланетянами.</li>
+      <li>Саган умер в декабре 1996 года, за несколько месяцев до премьеры; фильм вышел с посвящением ему.</li>
+      <li>Персонаж Джоди Фостер во многом основан на Джилл Тартар — реальном астрономе и одной из ключевых фигур проекта SETI; Тартар консультировала съёмки.</li>
+      <li>Главный сигнал в фильме идёт от звезды Вега в созвездии Лиры — в романе Сагана расстояние и звезда выбраны так, чтобы путешествие туда-обратно заняло для наблюдателей на Земле меньше человеческой жизни.</li>
+      <li>Для сцен с Биллом Клинтоном были использованы архивные кадры пресс-конференций президента, смонтированные так, чтобы он «реагировал» на события сюжета.</li>
+      <li>Машину пришельцев по сюжету строят на космодроме на острове Хоккайдо (Япония); натурные съёмки велись, в том числе, в реальной Радиоастрономической обсерватории Аресибо и на Very Large Array в Нью-Мексико.</li>
+      <li>Начальный «полёт камеры» из Солнечной системы в глубины космоса, призванный визуализировать масштаб Вселенной, стал одним из самых известных титульных трюков фильма и потребовал серьёзной работы студии визуальных эффектов.</li>
+      <li>Премьера в США состоялась 11 июля 1997 года; фильм стартовал со сборами около $20,6 млн за первый уикенд.</li>
+      <li>Фильм получил премию «Хьюго» (1998) в категории «Лучшая драматическая постановка»; Джоди Фостер была номинирована на «Оскар» за лучшую женскую роль.</li>
+    </ul>
+  </section>
+
+  <section id="numbers">
+    <h2><span class="num">05</span>Кассовые сборы</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Показатель</th><th>Значение</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Бюджет производства (оценка)</td><td class="num">$90 000 000</td></tr>
+          <tr><td>Премьера в США</td><td class="num">11 июля 1997</td></tr>
+          <tr><td>Сборы за первый уикенд (США)</td><td class="num">$20 584 908</td></tr>
+          <tr><td>Сборы в США и Канаде</td><td class="num">$100 920 329</td></tr>
+          <tr><td>Сборы в мире</td><td class="num">$171 120 329</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="muted" style="margin-top:1em;">По данным IMDb и box-office трекеров; цифры могут слегка отличаться в разных источниках.</p>
+  </section>
+
+  <section id="quote">
+    <h2><span class="num">06</span>Ключевая мысль</h2>
+    <blockquote>
+      «Если во Вселенной только мы — это чудовищная расточительность пространства».
+      <footer>Теглайн фильма; в оригинале: <em>«If it’s just us, it seems like an awful waste of space»</em></footer>
+    </blockquote>
+    <p>
+      «Контакт» остаётся редким для своего жанра фильмом: научная фантастика здесь не про взрывы
+      и вторжения, а про то, как человеческое существо справляется с чудом — и про честность
+      исследователя, для которого «доказательств нет» не означает «этого не было».
+    </p>
+  </section>
+
+</main>
+
+<footer class="src">
+  <div class="wrap">
+    <p>Источники: IMDb ·
+      Wikipedia (Contact, 1997).
+      <a href="https://untoldarchive.com/ru/">UntoldArchive.com</a>, 2026.</p>
+  </div>
+</footer>
+
+</body>
+</html>
